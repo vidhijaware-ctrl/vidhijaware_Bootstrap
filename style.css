@@ -1,0 +1,113 @@
+
+.navbar-brand img {
+  height: 50px;
+}
+
+
+.navbar-nav .nav-link {
+  font-weight: bold;
+  color: #003366 !important; 
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0055aa !important;
+}
+
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
+
+
+body {
+  padding-top: 0;
+}
+
+
+.navbar {
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(10px);
+  margin: 0%;
+}
+
+
+.dropdown-menu {
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+
+img:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+
+#menu-toggle {
+  display: none;
+}
+
+.mobile-menu {
+  display: none;
+}
+
+#menu-toggle:checked~.mobile-menu {
+  display: block;
+}
+
+@media (min-width: 992px) {
+  .mobile-toggle-btn {
+    display: none;
+  }
+}
+
+
+.hero-section {
+  background-color: #87CEEB; 
+  color: #003366;
+  padding: 5rem 1rem;
+}
+
+.hero-section h1,
+.hero-section h2,
+.hero-section h3 {
+  color: #003366;
+}
+
+
+.pink-bg-section {
+  background-color: #ffe6e6; 
+  color: #003366;
+  padding: 5rem 1rem;
+}
+
+
+footer {
+  background-color: #007BFF;
+  color: white;
+  padding: 3rem 1rem;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+.brand-strip img {
+  height: 20px;
+}

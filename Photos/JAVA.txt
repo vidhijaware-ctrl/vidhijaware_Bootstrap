@@ -1,0 +1,1116 @@
+https://meet.google.com/ojz-yqhs-mwc
+ 1. Which of the following is an incorrect statement about Interface?
+
+ 1. Interfaces specifies what class must do but not how it does
+ 2. Interfaces are specified public if they are to be accessed by any code in the 
+      program
+ 3. All variables in interface are implicitly final and static
+ 4. All variables are abstract and methods are static if interface is defined public
+
+
+2.What will be the output for given statement?
+   System.out.println("5"+"10"+"3"+"9"+"1");
+
+1.510391
+2.28
+3.51391
+4.271
+
+3. What happens when we access the same variable defined in two interfaces implemented by the same class?
+ 1. Compilation failure
+ 2. Runtime Exception
+ 3. The JVM is not able to identify the correct variable
+ 4. The interfaceName.variableName needs to be defined
+
+
+4.When do java exceptions occur in the course of a program's execution?
+*Choose the best option
+1.Run time
+2.Compilation Time
+3.Can Occur Any Time
+4.None of the above
+
+5.Which of the following is false about static keyword?
+*Choose the best option
+1.Static methods can access other static members directly.
+2.on static methods cannot access other static members directly
+3.static Import can access directly all the static members of class.
+4.static block gets called only once and a class can have multiple static blocks.
+
+
+6.which of these is used as a default for a member of a class if no access specifier is  used for it?
+*Choose the best option
+
+1.Public
+2.Private
+3.Default
+4.Auto
+
+7.Which is the correct syntax to make a single dimensional array?
+*Choose the best option
+
+1.int a []=new int [5];
+2.int a =new int[5];
+3.Both of the above
+4.None of the Above
+
+
+8.When is it decided if a method should be overloaded?
+*Choose the best option
+
+1.At run time 
+2.At compilt time 
+3.At coding time 
+4.At execution time
+
+9.Which of the following is an example of a garbage collection method?
+*Choose the best option
+
+1.sweep model
+2.Mark and sweep model
+3.Space management model
+4.Cleanupmodel
+
+10)Can an interface have a constructor?
+
+A. Yes
+B. No
+C. Yes but private only
+D. Yes but protected only
+
+
+
+#11.What will be the output of the following code snippet?
+    int a=15;
+    int b=25;
+    if ((a < b)|| (a = 5)>15)
+    System.out.println(a);
+    else
+    System.out.println(b);
+
+*Choose the best option
+1.Error
+2.15
+3.25
+4.No output
+
+#12.Which of the following statement is false?
+*Choose the best option
+1.Checked & unchecked exceptions are detected or occur only in run-time.
+2.javac by default handles the checked exceptions instead of forcing upon the  programmer 
+3.finally block always survives except System.exit(0)
+4.throws keyword is for satisfying javac instead of java
+
+
+#13.Method Overloading has multiple methods with:
+*Choose the best option
+
+1.same method name but different number or datatype of arguments.
+2.same method  name & same  number of arguments
+3.same method name & same  data type of arguments 
+4.All of the Above
+
+ 14. What is invalid about java.lang.Error in java?
+
+ 1. Errors are abnormal conditions in application
+ 2. Error indicates some serious problems that our application should not try to catch
+ 3. Error is unchecked Exception
+ 4. Error is a subclass of Throwable
+
+ 15. Which statement is true?
+
+ 1. catch(X x) can catch subclasses of X where X is a subclass of Exception
+ 2. Any statement that can throw an Exception must be enclosed in a try block
+ 3. The Error class is a RuntimeException
+ 4. Any statement that can throw an Error must be enclosed in a try block
+
+
+16.A place where a class's objects are kept is called as:
+*Choose the best option
+1.Heap
+2.Stack 
+3.Disk
+4.File
+
+17)Can interface methods be final?
+
+A. Yes
+B. No
+C. Only static final
+D. Only private
+
+18)Overridden methods support—
+
+A. Compile-time polymorphism
+B. Runtime polymorphism
+C. Both
+D. None
+
+
+
+19.What is false about constructor?
+*Choose the best option
+1.Constructors cannot be synchronized in java
+2.java does not provide default copy constructor
+3.constructor can have explicit return type
+4.this" and "super" can be used in a constructor
+
+20.What will be the output of the following code?
+    class Except_H
+
+    {
+
+         public static void main(String args[])
+
+           {
+             try
+             {
+               int a,b;
+               b = 0;
+               a = 5/b;
+               System.out.print("A");
+             }
+             catch(ArithmeticException e)
+             {
+      
+    System.out.print("B");
+
+            }
+             
+             }
+
+   }
+
+*Choose the best option
+1.A
+2.B
+3.Compilation Error
+4.Runtime Error
+
+
+21.Just-In-Time Compiler increases the efficiency of_______.
+*Choose the best option
+1.Compiler
+2.interpreter
+3.Garbage Collector
+4.Resource Allocation
+
+22)Private methods—
+
+A. Can be overridden
+B. Cannot be overridden
+C. Are visible to child class
+D. Automatically inherited
+
+ 23. Which of these can not be used for a variable name in Java?
+
+ 1. identifier
+ 2. keyword
+ 3. identifier & keyword
+ 4. none of the mentioned
+
+ 24. Which of the following best defines a class?
+
+ 1. Parent of an object
+ 2. Instance of an object
+ 3. Blueprint of an object
+ 4. Scope of an object
+
+ 25. Which component is used to compile, debug and execute the java programs?
+
+ 1. JRE
+ 2. JIT
+ 3. JDK
+ 4. JVM
+
+
+ 26. predict the output of following java program?
+ class Test
+ {
+ int i;
+ }
+ class Main{
+ public static void main(String[] args)
+ { Test t;
+ System.out.println(t.i);
+ }
+ }
+
+ 1. 0
+ 2. garbage value
+ 3. compiler error
+ 4. runtime error
+
+
+ 27. When Overloading does not occur?
+
+ 1. More than one method with same name but  different number or type of parameters
+ 2. More than one method with same name but different number of parameter
+ 3. More than one method with same name, same number of parameters but different 
+type of parameters
+ 4. More than one method with same name, same number of parameters and same type 
+of parameters but return type is different
+ 
+ 28. Which concept of Java is achieved by combining methods and attribute into a 
+class?
+ 
+1. Encapsulation
+ 2. Inheritance
+ 3. Polymorphism
+ 4. Abstraction
+
+ 29. What will be the output of the following program?
+ class Base {
+    final public void show() {
+       System.out.println("Base::show() called");
+    }
+ }
+class Derived extends Base {
+    public void show() {
+       System.out.println("Derived::show() called");
+    }
+ }
+class Main {
+    public static void main(String[] args) {
+        Base b = new Derived();
+        b.show();
+    }
+ }
+
+ 1. Base::show() called
+ 2. Derived::show() called
+ 3. Compiler error
+ 4. Runtime error
+
+ 30. Which of this keyword can be used in a subclass to call the constructor of 
+superclass?
+ 1. super
+ 2. this
+ 3. extent
+ 4. extends
+
+ 31. Which of these class is superclass of every class in Java?
+ 1. String class
+ 2. Object class
+ 3. Abstract class
+ 4. ArrayList class
+
+ 32. What is upcasting?
+
+ 1. Casting subtype to supertype
+ 2. Casting super type to subtype
+ 3. Casting subtype to super type and vice versa
+ 4. Casting anytype to any other type
+
+33. Which of these is a wrapper for data type int?
+1. Integer
+ 2. Long
+ 3. Byte
+ 4. Double
+
+34)Which of the following is a checked exception?
+
+A. NullPointerException
+B. SQLException
+C. ArithmeticException
+D. ArrayIndexOutOfBoundsException
+
+35) What is the correct ordering for the import, class and package declaration when found in a single file?
+1. package, import, class
+2. class, import, package
+3. import, package, class
+4. package, class, import
+
+36) Wrapper class is part of package_______
+1. java.lang
+2. java.util
+3. java.io
+4. java.wrapper
+
+37) sleep releases the lock whereas wait does not.
+1. True	       2. False
+
+38)	String s1=”hello”; String s2=”hello”; which one will return true 
+			a) s1==s2 b) s1.equals(s2) c) both a and b 
+
+39) Given the following code,what can be said about the statement  s=(sub)b  ?
+class base
+{
+}
+class sub extends base
+{
+}
+public class test12 
+{
+	public static void main(String args[])
+	{
+		base b=new base();
+		sub s=new sub();
+		s=(sub)b; 
+	}
+}
+a)	legal at compile time but illegal at runtime
+b)	illegal at compile time
+c)	legal at compile and runtime ,but (sub) cast is not needed
+d)	legal at compile and runtime ,but (sub) cast is strictly needed.
+
+40)  What will happen when you attempt to compile or run this code?
+class Base
+{
+public final void amethod ()
+{
+system.out.println (“amethod”);
+}
+}
+public class Fin extends Base
+{
+public static void main (String argv [] )
+{
+Base b = new Base() ;
+b.amethod () ;
+}
+}
+
+1. Compile time error indicating that a class with any final methods must be declared final itself
+2. Compile time error indicating that you inherit from a class with final methods.
+3. Run time error indicating that Base is not defined as final.
+4. Success in compilation and output of “amethod” at run time
+
+
+41)	You want to find out the value of the last element of an array. You write the following code. What will happen when you attempt to compile or run it?
+Public class MyAr
+{
+Public static void main (String argv[])
+{
+int [] I = new int [5] ;
+System.out.println(I [5]);
+}
+}
+1. An error at compile time.
+2. An error at run time.
+3. The value 0 will be output.
+4. The string “null” will be the output
+
+
+42) Default value of reference type is
+1. 0
+2. /0
+3. zero
+4. null
+
+43) Which declarations of main() method are valid in order to start the execution of an application?
+Select two correct answers
+a)	public void main(String args[])
+b)	public void static main(String args[])
+c)	public static main(String args[])
+d)	public static void main(String args[])
+
+44)	Given Following code :
+import java.io.*;
+class base
+{
+	void disp()throws IOException
+	{
+	}
+}
+class sub extends base
+{
+	void disp()throws Exception
+	{
+	}
+}
+
+public class myclass 
+{
+	public static void main(String args[])
+	{
+				
+	}
+}
+a) compile error   b) neither compilation nor runtime error c) no compilation error but exception at runtime.
+
+45)	int  arr[]=new int[25];  									
+which statement is true ?  									
+a) arr[24] is 0  b) arr[24] is not defined c) arr[25] is 0 d) arr[0] is null
+
+46)	what is the output?
+class base
+{
+}
+class sub1 extends base
+{
+}
+class sub2 extends sub1
+{
+}
+class sub3 extends sub2
+{
+}
+public class test12 
+{
+	public static void main(String args[])
+	{
+		sub1 s=new sub2();
+		base b=s; 
+		if(b instanceof base)
+		{
+			System.out.println("base");
+		}
+		if(b instanceof sub1)
+		{
+			System.out.println("sub1");
+		}
+		if(b instanceof sub2)
+		{
+			System.out.println("sub2");
+		}
+		if(b instanceof sub3)
+		{
+			System.out.println("sub3");
+		}
+		
+	}
+}
+Select three correct answers.
+a)	base
+b)	sub3
+c)	sub1
+d)	sub2
+
+
+47)predict the output
+
+ public class Foo { 
+ public static void main(String[] args) { 
+ try { 
+ return; 
+ } finally { 
+ System.out.println( "Finally" ); 
+ } 
+ } 
+ } 
+What is the result?
+
+
+48)predict the output
+
+Given:
+public class Test 
+{
+      public static void throwIt() 
+         {
+               throw new Exception();
+         }
+       public static void main(String[] args) 
+         {
+                try 
+                   {
+                       System.out.println("Hey There");
+                   }
+                finally 
+                   {
+                        System.out.println("in Finally");
+                   }
+          }
+}
+What will happen when one tries to compile and run above code?
+
+49)Which interface must be implemented for try-with-resources?
+
+A. Serializable
+B. AutoCloseable
+C. Runnable
+D. Cloneable
+
+
+50)Which two can be used to create a new Thread?
+
+1)Extend java.lang.Thread and override the run method.
+2)Extend java.lang.Runnable and override the start method.
+3)Implement java.lang.thread and implement the run method.
+4)Implement java.lang.Runnable and implement the run method.
+
+51)try-with-resources was introduced in—
+
+A. Java 5
+B. Java 6
+C. Java 7
+D. Java 8
+
+52)What is the main advantage of try-with-resources?
+
+A. Faster execution
+B. Automatic resource closing
+C. Thread safety
+D. More readable catch blocks
+
+53)Which of the following must an abstract class have?
+
+A. At least one abstract method
+B. No constructors
+C. No objects
+D. A default method
+
+
+54)
+What is the result of executing the following code, using the parameters 4 and 0: 
+public void divide(int a, int b)
+ {
+      try
+          {
+             int c = a / b; 
+         }
+     catch (Exception e)
+      {
+         System.out.print("Exception ");
+      }
+    finally 
+   {
+       System.out.println("Finally");
+  }
+
+
+1)Prints out: Exception Finally 
+2)Prints out: Finally 
+3)Prints out: Exception 
+4)No output
+
+-==============================
+55)	What is garbage collection process in java ?
+a)	The operating system periodically deletes all the java files available on the system.
+b)	Unused package in program is automatically deleted.
+c)	When all references to an object are gone, memory used by that object is automatically reclaimed.
+d)	The JVM checks the output of any java program and deletes anything that does not make sense.
+=======================================
+56)	specify which of the following is true ?
+a)	protected members can not be accessed directly in the same package.
+b)	Protected member can be accessed with super class reference in different package.
+c)	Private member can be accessed by subclass using super keyword.
+d)	Constructors are not inherited.
+=================================
+57)	Can you declare method local variable as final and can an abstract class may be final?
+a)	Yes, yes
+b)	Yes, no
+c)	No, yes
+d)	No, no
+
+
+58)	Which of the following is not abstract?
+a)	Thread  b) Collection  c) AbstractList    d) List
+==================================
+
+59)	 Which string instance method would return true when invoked liked this:
+a.method(b)
+where a=”BUTTERfly”   and   b=”butterFLY”
+a)	equalsIgnoreCase()    b) toUpperCase()  c) toLowerCase()  d) equals()
+============================
+60)What is the difference between this() and super() ?
+a)	super() constructor is invoked within a method of a class while this() constructor is used within the constructor of the sub class.
+b)	this() constructor is invoked  outside a method of a class while super() constructor is invoked within the constructor of the sub class.
+c)	this() constructor is invoked  within a method of a class while super() constructor is invoked outside the constructor of the sub class.
+d)	this() constructor is invoked within a constructor of a class while super() constructor is used within the constructor of the sub class.
+===========================
+61) what is the name of the interface used to represent collections that maintain non-unique elements in order?
+Select the one correct answer
+a)	Set
+b)	List
+c)	Map
+d)	SortedSet
+
+62)Which of the following can retrieve the elements in forward and backward direction also?
+	1. Iterator
+	2. ListIterator
+	3. Both 1 and 2
+	4. None of the above 
+
+
+63) Cow is an Animal and has a tail is represented by which of these classes?
+	1. Class cow extends Animal { String tail; }
+	2. Class cow implements Animal { tail string;}
+	3. Class cow extends tail { Animal ani; }
+	4. None of the above
+
+64) Integer i = new Integer(10);
+          int i2 = 10;
+         System.out.printIn( i = = i2); 
+         What does this code print?
+1.	Prints false 
+2.	Prints true
+3.	Compile Error at 1 
+4.	Runtime Error at 1
+
+65) Which of the following is a false?
+	1. StringBuffer class is synchronized and StringBuilder is not
+	2. StringBuilder class is synchronized and StringBuffer is not 
+	3. For using several threads StringBuffer should be used 
+	4. None of the above 
+
+66) What is the difference between returns and System.exit(0)?
+	1. return statement is used inside a  method to come out of it. System.exit(0) is used in any 
+          	    method to come out of the program
+	2. Syetem.exit(0) statement is used inside a method to come out of it. Return is used in any 
+                method to come out of the program.
+	3. Both 1 and 2
+	4. None of the above 
+
+67)Abstract methods cannot be—
+
+A. public
+B. private
+C. protected
+D. package-private
+
+68)Generics were introduced in—
+
+A. Java 1.4
+B. Java 1.5
+C. Java 1.6
+D. Java 1.7
+
+
+
+69) Which of these classes implements Set interface?
+a) ArrayList
+b) HashSet
+c) LinkedList
+d) DynamicList
+
+
+
+70)Generics do not support—
+
+A. Classes
+B. Interfaces
+C. Primitive types
+D. Inheritance
+
+71)What happens when finalize() is called on an object?
+A
+The object is immediately garbage collected.
+B
+The garbage collector calls it before collecting the object.
+C
+The object gets permanently deleted from memory.
+D
+It prevents an object from being collected.
+
+72)Which allows heterogeneous data?
+
+A. ArrayList
+B. Generics List<T>
+C. List<Object>
+D. List<Integer>
+
+73)When a thread object is created but start() is not called, the thread is in which state?
+
+A. RUNNABLE
+B. NEW
+C. WAITING
+D. BLOCKED
+
+74)Which method transitions a thread from NEW → RUNNABLE?
+
+A. run()
+B. wait()
+C. start()
+D. sleep()
+
+
+
+
+
+
+
+
+75)Which of the following statements about abstract classes is correct?
+a)Abstract classes cannot have constructors.
+b)Abstract classes cannot have static methods.
+c)An object of an abstract class cannot be instantiated.
+d)Abstract classes cannot have final methods.
+
+76)
+Which of the following is true about interfaces in java.
+
+1) An interface can contain following type of members.
+....public, static, final fields (i.e., constants) 
+....default and static methods with bodies
+
+2) An instance of interface can be created.
+
+3) A class can implement multiple interfaces.
+
+4) Many classes can implement the same interface.
+A
+1, 3 and 4
+
+B
+1, 2 and 4
+
+C
+2, 3 and 4
+
+D
+1, 2, 3 and 4
+
+
+77)In Java, we can make a class abstract by
+A
+Declaring it abstract using the abstract keyword.
+B
+Making at least one method final.
+C
+Declaring all methods as static.
+D
+Declaring at least one method as abstract.
+
+78)
+What will be the output of the following program?
+
+
+int[][] matrix = {
+    {1, 2, 3},
+    {4, 5, 6},
+    {7, 8, 9}
+};
+System.out.println(matrix[1][2]);
+
+A
+4
+
+B
+5
+
+C
+6
+
+D
+9
+
+79)How can you correctly initialize a 2D array in Java?
+
+A
+int[][] arr = new int(3,3);
+
+B
+int arr[][] = {{1,2}, {3,4}};
+
+C
+int arr[][] = new int[2][2]{{1,2}, {3,4}};
+
+D
+int arr[2][2] = {1,2,3,4};
+
+80)
+What will be the output of this program?
+
+
+class Demo {
+    int num;
+    Demo() {
+        this(100);
+        System.out.println("Default Constructor");
+    }
+    Demo(int n) {
+        num = n;
+        System.out.println("Parameterized Constructor");
+    }
+}
+public class Main {
+    public static void main(String[] args) {
+        Demo obj = new Demo();
+    }
+}
+
+
+A
+Default Constructor
+
+B
+Parameterized Constructor
+
+C
+Parameterized Constructor
+Default Constructor
+
+D
+Compilation Error
+
+81)Which method wakes a thread from WAITING state?
+
+A. sleep()
+B. notify() or notifyAll()
+C. interrupt()
+D. yield()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
