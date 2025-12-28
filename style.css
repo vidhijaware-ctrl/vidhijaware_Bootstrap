@@ -1,57 +1,45 @@
-
-.navbar-brand img {
-  height: 50px;
-}
-
-
-.navbar-nav .nav-link {
-  font-weight: bold;
-  color: #003366 !important; 
-}
-
-.navbar-nav .nav-link:hover {
-  color: #0055aa !important;
-}
-
-
-.dropdown:hover .dropdown-menu {
-  display: block;
-  margin-top: 0;
-}
-
-
 body {
-  padding-top: 0;
+  margin: 0;
 }
 
-
-.navbar {
-  background: rgba(255, 255, 255, 0.85) !important;
-  backdrop-filter: blur(10px);
-  margin: 0%;
+.rounded-img {
+  border-radius: 8px;
 }
 
-
-.dropdown-menu {
-  display: block;
-  opacity: 0;
-  visibility: hidden;
-  transform: translateY(10px);
-  transition: all 0.3s ease;
-}
-
-.dropdown:hover .dropdown-menu {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-}
-
-
-img:hover {
-  transform: scale(1.05);
+img {
   transition: 0.3s;
 }
 
+.zoom-card:hover {
+  transform: scale(1.05);
+}
+
+.btn-animate {
+  transition: 0.3s;
+}
+
+.btn-animate:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.fade-slide,
+.auto-anim {
+  opacity: 0;
+  transform: translateY(25px);
+  animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
 
 #menu-toggle {
   display: none;
@@ -61,36 +49,19 @@ img:hover {
   display: none;
 }
 
-#menu-toggle:checked~.mobile-menu {
+#menu-toggle:checked ~ .mobile-menu {
   display: block;
 }
 
-@media (min-width: 992px) {
-  .mobile-toggle-btn {
-    display: none;
-  }
-}
-
-
 .hero-section {
-  background-color: #87CEEB; 
-  color: #003366;
+  background-color: #87CEEB;
   padding: 5rem 1rem;
 }
-
-.hero-section h1,
-.hero-section h2,
-.hero-section h3 {
-  color: #003366;
-}
-
 
 .pink-bg-section {
-  background-color: #ffe6e6; 
-  color: #003366;
+  background-color: #ffe6e6;
   padding: 5rem 1rem;
 }
-
 
 footer {
   background-color: #007BFF;
@@ -103,11 +74,12 @@ footer a {
   text-decoration: none;
 }
 
-footer a:hover {
-  text-decoration: underline;
-}
-
-
 .brand-strip img {
   height: 20px;
+}
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
 }

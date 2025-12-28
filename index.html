@@ -12,166 +12,153 @@
 
 <body>
 
-  <header>
-    <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
-      <div class="container-fluid">
+<header>
 
-        <input type="checkbox" id="menu-toggle">
-        <label for="menu-toggle" class="btn btn-outline-dark mobile-toggle-btn d-lg-none">
-          ☰ Menu
-        </label>
+<nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+  <div class="container-fluid">
 
-        <div class="mobile-menu bg-light p-3 d-lg-none shadow">
-          <a class="d-block mb-2" href="#">Products</a>
-          <a class="d-block mb-2" href="#">Recipes</a>
-          <a class="d-block mb-2" href="#">Experience Ice Cream</a>
-          <a class="d-block mb-2" href="#">Brands</a>
-          <a class="d-block mb-2" href="#">Flavor Finder</a>
-          <a class="d-block mb-2" href="#">Flavor Quiz</a>
-        </div>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="btn btn-outline-dark d-lg-none">☰ Menu</label>
 
-        <!-- LEFT MENU -->
-        <ul class="navbar-nav me-auto">
-          <li class="nav-item dropdown">
-            <a class="nav-link">Products</a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Ice Cream Bars</a></li>
-              <li><a class="dropdown-item" href="#">Ice Cream Cones</a></li>
-              <li><a class="dropdown-item" href="#">Ice Cream Sandwiches</a></li>
-              <li><a class="dropdown-item" href="#">Scoopable Ice Cream</a></li>
-              <li><a class="dropdown-item" href="#">Mini Ice Cream</a></li>
-              <li><a class="dropdown-item" href="#">Non-Dairy Ice Cream</a></li>
-              <li><a class="dropdown-item" href="#">All Ice Cream</a></li>
-            </ul>
-          </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link">Recipes</a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Sundaes</a></li>
-              <li><a class="dropdown-item" href="#">Kid Friendly</a></li>
-              <li><a class="dropdown-item" href="#">All Ice Cream Recipes</a></li>
-              <li><a class="dropdown-item" href="#">Drinks & Floats</a></li>
-              <li><a class="dropdown-item" href="#">Brownie & Bars</a></li>
-              <li><a class="dropdown-item" href="#">Cake & Cupcakes</a></li>
-              <li><a class="dropdown-item" href="#">Pies</a></li>
-            </ul>
-          </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link">Experience Ice Cream</a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Flavor Quiz</a></li>
-              <li><a class="dropdown-item" href="#">History</a></li>
-              <li><a class="dropdown-item" href="#">Nutrition Center</a></li>
-              <li><a class="dropdown-item" href="#">Themes</a></li>
-            </ul>
-          </li>
+    <div class="mobile-menu bg-light p-3 shadow d-lg-none fade-slide">
+      <a class="d-block mb-2" href="#">Products</a>
+      <a class="d-block mb-2" href="#">Recipes</a>
+      <a class="d-block mb-2" href="#">Experience Ice Cream</a>
+      <a class="d-block mb-2" href="#">Brands</a>
+      <a class="d-block mb-2" href="#">Flavor Finder</a>
+      <a class="d-block mb-2" href="#">Flavor Quiz</a>
+    </div>
+
+    <ul class="navbar-nav me-auto d-none d-lg-flex">
+      <li class="nav-item dropdown">
+        <a class="nav-link">Products</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Ice Cream Bars</a></li>
+          <li><a class="dropdown-item" href="#">Ice Cream Cones</a></li>
+          <li><a class="dropdown-item" href="#">Ice Cream Sandwiches</a></li>
+          <li><a class="dropdown-item" href="#">Scoopable Ice Cream</a></li>
+          <li><a class="dropdown-item" href="#">Mini Ice Cream</a></li>
+          <li><a class="dropdown-item" href="#">Non-Dairy Ice Cream</a></li>
+          <li><a class="dropdown-item" href="#">All Ice Cream</a></li>
         </ul>
+      </li>
 
-        <!-- CENTER LOGO -->
-        <a class="navbar-brand mx-auto" href="#">
-          <img src="Photos/Ice-Cream-Logo-Color-Outline-350x350.png" alt="Ice Cream Logo">
-        </a>
-
-        <!-- RIGHT MENU -->
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item dropdown">
-            <a class="nav-link">Brands</a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Outshine</a></li>
-              <li><a class="dropdown-item" href="#">Drumstick</a></li>
-              <li><a class="dropdown-item" href="#">OREO</a></li>
-              <li><a class="dropdown-item" href="#">Kit-Kat</a></li>
-              <li><a class="dropdown-item" href="#">Crunch</a></li>
-            </ul>
-          </li>
-          <li class="nav-item"><a class="nav-link" href="#">Flavor Finder</a></li>
-          <li class="nav-item dropdown">
-            <a class="nav-link">Flavor Quiz</a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="#">Start Quiz</a></li>
-            </ul>
-          </li>
+      <li class="nav-item dropdown">
+        <a class="nav-link">Recipes</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Sundaes</a></li>
+          <li><a class="dropdown-item" href="#">Kid Friendly</a></li>
+          <li><a class="dropdown-item" href="#">All Ice Cream Recipes</a></li>
+          <li><a class="dropdown-item" href="#">Drinks & Floats</a></li>
+          <li><a class="dropdown-item" href="#">Brownie & Bars</a></li>
+          <li><a class="dropdown-item" href="#">Cake & Cupcakes</a></li>
+          <li><a class="dropdown-item" href="#">Pies</a></li>
         </ul>
+      </li>
 
-      </div>
-    </nav>
+      <li class="nav-item dropdown">
+        <a class="nav-link">Experience Ice Cream</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Flavor Quiz</a></li>
+          <li><a class="dropdown-item" href="#">History</a></li>
+          <li><a class="dropdown-item" href="#">Nutrition Center</a></li>
+          <li><a class="dropdown-item" href="#">Themes</a></li>
+        </ul>
+      </li>
+    </ul>
 
-    <!-- PHOTOS -->
-    <section class="bg-info bg-opacity-10 py-2 brand-strip">
-      <div class="container-fluid d-flex align-items-center gap-3">
-        <img src="Photos/OREO-Logo-Utility-Nav.webp" alt="OREO">
-        <img src="Photos/Outshine-Utility-Nav-Logo.webp" alt="Outshine">
-        <img src="Photos/Haagen-Dazs-Logo-Utility-Nav.webp" alt="Haagen Dazs">
-        <img src="Photos/Frollies-Utility-Nav-Logo.webp" alt="Frollies">
-        <img src="Photos/Drumstick-Logo-Utility-Nav.webp" alt="Drumstick">
-        <img src="Photos/edys-dreyers-utility-nav-logo.webp" alt="Edy's/Dreyers">
-        <p class="ms-auto mb-0 fw-semibold">Corporate Foodservice</p>
-      </div>
-    </section>
-  </header>
+    <a class="navbar-brand mx-auto fade-slide" href="#">
+      <img src="Photos/Ice-Cream-Logo-Color-Outline-350x350.png" class="rounded-img">
+    </a>
 
-  <main>
-    <!-- HERO SECTION -->
-    <section class="hero-section">
-      <div class="container-fluid">
-        <div class="row align-items-center">
-          <div class="col-md-6">
-            <h1 class="fw-bold display-4">The best ice cream brands</h1>
-            <h2>All your faves,</h2>
-            <h3>all in one place.</h3>
-            <button class="btn btn-primary btn-lg mt-3">Get the scoop</button>
-          </div>
-          <div class="col-md-6 text-center">
-            <img src="Photos/cq5dam.web.1280.1280 (1).jpeg" class="img-fluid" alt="Ice Cream Hero">
-          </div>
-        </div>
-      </div>
-    </section>
+    <ul class="navbar-nav ms-auto d-none d-lg-flex">
+      <li class="nav-item dropdown">
+        <a class="nav-link">Brands</a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="#">Outshine</a></li>
+          <li><a class="dropdown-item" href="#">Drumstick</a></li>
+          <li><a class="dropdown-item" href="#">OREO</a></li>
+          <li><a class="dropdown-item" href="#">Kit-Kat</a></li>
+          <li><a class="dropdown-item" href="#">Crunch</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a class="nav-link" href="#">Flavor Finder</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Flavor Quiz</a></li>
+    </ul>
 
-    <!-- QUIZ SECTION -->
-    <section class="pink-bg-section">
-      <div class="container-fluid">
-        <div class="row align-items-center mb-5">
-          <div class="col-md-6">
-            <h2 class="fw-bold">Find your new fave flavor.</h2>
-            <p class="fs-4">Take the quiz to see flavor you're feeling.</p>
-            <button class="btn btn-primary btn-lg">Take the quiz →</button>
-          </div>
-          <div class="col-md-6 text-center">
-            <img src="Photos/home-new-flavor.png" class="img-fluid" alt="New Flavor">
-          </div>
-        </div>
+  </div>
+</nav>
 
-        <!-- FEATURE CARDS -->
-        <div class="row g-2">
-          <div class="col-3"><img src="Photos/featurecard (1).png" class="img-fluid" alt="Feature 1"></div>
-          <div class="col-3"><img src="Photos/featurecard (2).png" class="img-fluid" alt="Feature 2"></div>
-          <div class="col-3"><img src="Photos/featurecard (3).png" class="img-fluid" alt="Feature 3"></div>
-          <div class="col-3"><img src="Photos/featurecard.png" class="img-fluid" alt="Feature 4"></div>
-        </div>
-      </div>
-    </section>
-  </main>
+<section class="brand-strip py-2 fade-slide">
+  <div class="container-fluid d-flex align-items-center gap-3 flex-wrap">
+    <img src="Photos/OREO-Logo-Utility-Nav.webp" class="rounded-img">
+    <img src="Photos/Outshine-Utility-Nav-Logo.webp" class="rounded-img">
+    <img src="Photos/Haagen-Dazs-Logo-Utility-Nav.webp" class="rounded-img">
+    <img src="Photos/Frollies-Utility-Nav-Logo.webp" class="rounded-img">
+    <img src="Photos/Drumstick-Logo-Utility-Nav.webp" class="rounded-img">
+    <img src="Photos/edys-dreyers-utility-nav-logo.webp" class="rounded-img">
+    <p class="ms-auto fw-semibold mb-0">Corporate Foodservice</p>
+  </div>
+</section>
 
-  <!-- FOOTER -->
-  <footer>
-    <section class="container-fluid text-center">
-      <div class="mb-4">
-        <img src="Photos/Ice-Cream-Logo-Color-Outline-350x350.png" class="img-fluid" alt="logo" style="height:80px;">
+</header>
+
+<main>
+
+<section class="hero-section">
+  <div class="container-fluid">
+    <div class="row align-items-center">
+      <div class="col-12 col-md-6 auto-anim">
+        <h1 class="fw-bold display-4">The best ice cream brands</h1>
+        <h2>All your faves,</h2>
+        <h3>all in one place.</h3>
+        <button class="btn btn-primary btn-lg btn-animate mt-3">Get the scoop</button>
       </div>
-      <div class="row justify-content-center text-center">
-        <div class="col-6 col-md-2 mb-2"><a href="#">Privacy</a></div>
-        <div class="col-6 col-md-2 mb-2"><a href="#">Accessibility Statement</a></div>
-        <div class="col-6 col-md-2 mb-2"><a href="#">Sitemap</a></div>
-        <div class="col-6 col-md-2 mb-2"><a href="#">Terms & Conditions</a></div>
-        <div class="col-6 col-md-2 mb-2"><a href="#">Coupon Redemption Policy</a></div>
-        <div class="col-6 col-md-2 mb-2"><a href="#">Contact Us</a></div>
-        <div class="col-6 col-md-2 mb-2"><a href="#">Cookie Policy</a></div>
+      <div class="col-12 col-md-6 text-center auto-anim">
+        <img src="Photos/cq5dam.web.1280.1280 (1).jpeg" class="img-fluid rounded-img zoom-card">
       </div>
-    </section>
-  </footer>
+    </div>
+  </div>
+</section>
+
+<section class="pink-bg-section">
+  <div class="container-fluid">
+    <div class="row align-items-center mb-5">
+      <div class="col-12 col-md-6 auto-anim">
+        <h2 class="fw-bold">Find your new fave flavor.</h2>
+        <p class="fs-4">Take the quiz to see flavor you're feeling.</p>
+        <button class="btn btn-primary btn-lg btn-animate">Take the quiz →</button>
+      </div>
+      <div class="col-12 col-md-6 text-center auto-anim">
+        <img src="Photos/home-new-flavor.png" class="img-fluid rounded-img zoom-card">
+      </div>
+    </div>
+
+    <div class="row g-2">
+      <div class="col-6 col-md-3 auto-anim"><img src="Photos/featurecard (1).png" class="img-fluid rounded-img zoom-card"></div>
+      <div class="col-6 col-md-3 auto-anim"><img src="Photos/featurecard (2).png" class="img-fluid rounded-img zoom-card"></div>
+      <div class="col-6 col-md-3 auto-anim"><img src="Photos/featurecard (3).png" class="img-fluid rounded-img zoom-card"></div>
+      <div class="col-6 col-md-3 auto-anim"><img src="Photos/featurecard.png" class="img-fluid rounded-img zoom-card"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <section class="container-fluid text-center">
+    <img src="Photos/Ice-Cream-Logo-Color-Outline-350x350.png" class="img-fluid rounded-img mb-4" style="height:80px;">
+    <div class="row justify-content-center">
+      <div class="col-6 col-md-2 mb-2"><a href="#">Privacy</a></div>
+      <div class="col-6 col-md-2 mb-2"><a href="#">Accessibility Statement</a></div>
+      <div class="col-6 col-md-2 mb-2"><a href="#">Sitemap</a></div>
+      <div class="col-6 col-md-2 mb-2"><a href="#">Terms & Conditions</a></div>
+      <div class="col-6 col-md-2 mb-2"><a href="#">Coupon Redemption Policy</a></div>
+      <div class="col-6 col-md-2 mb-2"><a href="#">Contact Us</a></div>
+      <div class="col-6 col-md-2 mb-2"><a href="#">Cookie Policy</a></div>
+    </div>
+  </section>
+</footer>
 
 </body>
-
 </html>
